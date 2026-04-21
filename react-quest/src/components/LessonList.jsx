@@ -1,6 +1,7 @@
 import LessonCard from "./LessonCard"
 
 export default function LessonList({ lessons }) {
+    console.log(lessons)
   return (
     <section className="space-y-4">
       <div className="flex items-end justify-between gap-4">
