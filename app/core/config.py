@@ -5,5 +5,6 @@ DATA_DIR = BASE_DIR / "data"
 
 LESSONS_FILE = DATA_DIR / "lessons.json"
 QUIZ_FILE = DATA_DIR / "quiz_questions.json"
+PROGRESS_FILE = DATA_DIR / "progress.json"
 
 FRONTEND_ORIGIN = "http://localhost:5173"
