@@ -2,6 +2,7 @@ import { useState } from "react"
 import Header from "./components/Header"
 import LessonList from "./components/LessonList"
 import GoalsCard from "./components/GoalsCard"
+import ProgressCard from "./components/ProgressCard"
 import QuizCard from "./components/QuizCard"
 import { lessons } from "./data/lessons"
 import { quizQuestions } from "./data/quizQuestions"
@@ -38,6 +39,11 @@ function App() {
 
           <div className="flex flex-col gap-6">
             <GoalsCard />
+            <ProgressCard
+              score={score}
+              answeredCount={answeredCount}
+              totalQuestions={quizQuestions.length}
+            />
             <QuizCard
               questionData={quizQuestions[currentQuestionIndex]}
               onAnswerChecked={handleAnswerChecked}
