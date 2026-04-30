@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException
 
 from app.core.config import LESSONS_FILE
-from app.models.lesson import Lesson
+from app.models.lessons import Lesson
 from app.services.file_service import read_json
 
 router = APIRouter(prefix="/lessons", tags=["lessons"])
