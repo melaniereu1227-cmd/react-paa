@@ -1,8 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
 from app.core.config import FRONTEND_ORIGIN
-from app.routers import lessons, quiz, progress
+from app.routers import lessons, quiz, progress, mongo_lessons
 
 app = FastAPI(title="ReactQuest API")
 
@@ -17,6 +16,7 @@ app.add_middleware(
 app.include_router(lessons.router)
 app.include_router(quiz.router)
 app.include_router(progress.router)
+app.include_router(mongo_lessons.router)
 
 @app.get("/")
 def read_root():
